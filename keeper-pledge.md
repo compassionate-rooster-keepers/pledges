@@ -1,12 +1,12 @@
 # Compassionate Rooster Keeper Pledge
 
-*A voluntary commitment to ethical rooster care and husbandry*
+*This pledge serves as a public symbol of dedication to compassionate rooster care. It represents a voluntary commitment to ethical standards and is *not* a legal contract.*
 
 ## The Pledge
 
 I commit to being a **Compassionate Rooster Keeper** by following these standards for the care and welfare of roosters and cockerels under my responsibility.
 
-## 🏠 Housing & Environment
+## Housing & Environment
 
 I pledge to provide:
 
@@ -16,7 +16,7 @@ I pledge to provide:
 - **Appropriate perches/bedding:** Perches or dry, clean bedding for them to rest comfortably on
 - **Access to outdoors:** When possible, opportunity for fresh air, sunlight, and natural foraging
 
-## 🍃 Health & Nutrition
+## Health & Nutrition
 
 I pledge to provide:
 
@@ -26,7 +26,7 @@ I pledge to provide:
 - **Veterinary care:** Prompt medical attention when needed (and able)
 - **Preventive care:** Vaccinations, parasite prevention, and health maintenance as appropriate (and able)
 
-## 🤲 Handling
+## Handling
 
 I pledge to:
 
@@ -34,7 +34,7 @@ I pledge to:
 - **Safe lifting:** Never pick up roosters by their legs, wings, neck, tail, or single wing
 - **Proper carrying:** Use two-handed techniques that support the bird's body and keep them secure
 
-## 🧠 Behavior Management
+## Behavior Management
 
 While managing the unique behaviors of roosters, I pledge to: 
 
@@ -43,7 +43,7 @@ While managing the unique behaviors of roosters, I pledge to:
 - **Understand rooster behavior:** Learn about natural rooster behaviors and social needs
 - **Respect their nature:** Allow roosters to express natural behaviors when safely possible and give them room to "make mistakes" as they learn and develop
 
-## ⚖️ Ethical Decision-Making
+## Ethics
 
 When faced with difficult decisions about roosters I cannot keep, I pledge to:
 
@@ -55,7 +55,7 @@ When faced with difficult decisions about roosters I cannot keep, I pledge to:
 - **Consider humane dispatch:** Recognize that humane dispatching for food may be more compassionate than placement in unsuitable situations
 - **Never abandon:** Never abandon roosters or place them in situations where they may suffer
 
-## 🌱 Continuous Learning
+## Continuous Learning
 
 I pledge to:
 
@@ -68,21 +68,4 @@ I pledge to:
 
 ## Taking This Pledge
 
-By committing to these standards, I join a community of **Compassionate Rooster Keepers** who believe every rooster deserves humane treatment throughout their life.
-
-**Date:** _______________
-
-**Name/Farm:** _______________
-
-**Signature:** _______________
-
----
-
-*This pledge represents a commitment to ethical standards, not a legal contract. It serves as a public symbol of dedication to compassionate rooster care.*
-
-## Resources & Support
-
-- [CRK Community Guidelines](#) *(coming soon)*
-- [Rooster Care Best Practices](#) *(coming soon)*
-- [Finding Help with Difficult Decisions](#) *(coming soon)*
-- [Connect with Other Compassionate Rooster Keepers](#) *(coming soon)*
+By committing to these standards, I join a community of **Compassionate Rooster Keepers** who believe that *every* rooster deserves humane treatment throughout their life.
